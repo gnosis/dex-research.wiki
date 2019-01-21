@@ -1,0 +1,11 @@
+SIMPLE 
+------
+All fees, rewards, and parameters are allocated so that they transparently align with productive efforts of the participating actors. All dynamically calculated parameters have to be transparent to all participants.
+
+EFFICIENT 
+---------
+Market performance (cost/benefit, speed, volatility…) benchmarks against competing decentralized and centralized (pure-token) exchanges.
+
+FAILSAFE 
+--------
+No opportunistic action can be taken by individual or colluding actors without incurring significant costs and/or efforts.
