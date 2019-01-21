@@ -1,0 +1,5 @@
+
+* Stages_, design-goals_, design-challenges_
+* Actors_, payments_, data_, transactions_, storage_, effort_
+* Mechanisms_
+* Worksteps_, interactions_
