@@ -62,11 +62,9 @@ item item item
 Links
 -----
 
-`Google's HomePage <www.google.com>`_
-
-`dFusion Specificaion <https://github.com/gnosis/dex-research/blob/master/dFusion/dFusion.rst>`_
-
-`specific Function in smart contract <https://github.com/gnosis/dex-contracts/blob/e25b58b719c74764a3affe7b2c670a2baef2302b/contracts/SnappBase.sol#L106-L121>`_
+1. `Google's HomePage <www.google.com>`_
+2. `dFusion Specificaion <https://github.com/gnosis/dex-research/blob/master/dFusion/dFusion.rst>`_
+3. `specific Function in smart contract <https://github.com/gnosis/dex-contracts/blob/e25b58b719c74764a3affe7b2c670a2baef2302b/contracts/SnappBase.sol#L106-L121>`_
 
 Code Blocks
 -----------
