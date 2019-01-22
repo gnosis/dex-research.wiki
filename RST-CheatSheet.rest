@@ -1,0 +1,52 @@
+==============
+Document Title
+==============
+
+.. contents::
+
+
+Section
+=======
+
+**Bold text**
+
+*Italic text*
+
+Subsection
+----------
+
+
+Sub-subsection
+~~~~~~~~~~~~~~
+
+**Enumerated List**
+
+1. Item 1
+    1. sub item
+    2. four space indentation
+2. Item 2
+    a. subitem
+
+
+**Itemized list**
+
+- Bullet 1
+- Bullet 2
+    - Sub bullet 1
+    - Sub bullet 2
+
+Section 2
+---------
+
+Tables
+~~~~~~
+
+==== ==== ====
+Col1 Col2 Col3
+==== ==== ====
+item item item
+item item item
+item item item
+==== ==== ====
+
+
