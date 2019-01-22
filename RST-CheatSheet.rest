@@ -8,19 +8,29 @@ Document Title
 Section
 =======
 
-**Bold text**
-
-*Italic text*
-
 Subsection
 ----------
-
 
 Sub-subsection
 ~~~~~~~~~~~~~~
 
-**Enumerated List**
 
+
+Common Items
+============
+
+Text Highlighting
+-----------------
+
+**Bold text**
+
+*Italic text*
+
+Lists
+-----
+
+Enumerated
+~~~~~~~~~~
 1. Item 1
     1. sub item
     2. four space indentation
@@ -30,16 +40,13 @@ Sub-subsection
     - non-enumerated sub items
         1. Enumerated sub sub item
 
-
-**Itemized list**
+Itemized (non-enumerated)
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - Bullet 1
 - Bullet 2
     - Sub bullet 1
     - Sub bullet 2
-
-Section 2
-=========
 
 Tables
 ------
