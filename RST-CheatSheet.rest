@@ -24,8 +24,11 @@ Sub-subsection
 1. Item 1
     1. sub item
     2. four space indentation
+        1. enumerated sub sub item
+        2. another sub sub item
 2. Item 2
-    a. subitem
+    - non-enumerated sub items
+        1. Enumerated sub sub item
 
 
 **Itemized list**
@@ -36,10 +39,10 @@ Sub-subsection
     - Sub bullet 2
 
 Section 2
----------
+=========
 
 Tables
-~~~~~~
+------
 
 ==== ==== ====
 Col1 Col2 Col3
@@ -49,4 +52,62 @@ item item item
 item item item
 ==== ==== ====
 
+Links
+-----
 
+`Google's HomePage <www.google.com>`_
+
+`dFusion Specificaion <https://github.com/gnosis/dex-research/blob/master/dFusion/dFusion.rst>`_
+
+`specific Function in smart contract <https://github.com/gnosis/dex-contracts/blob/e25b58b719c74764a3affe7b2c670a2baef2302b/contracts/SnappBase.sol#L106-L121>`_
+
+Code Blocks
+-----------
+
+Python
+~~~~~~
+.. code:: python
+
+    def centroid_index(arr):
+        """
+        :param arr: list(int)
+        :return: first occurring index, i, of arr for which 
+        sum(arr[:i]) == sum(arr[i:]) or None if it does not exist.
+        """
+        s = sum(arr)
+        c, i = 0, 0
+        while i < len(arr):
+            c += arr[i]
+            s -= arr[i]
+            if c - arr[i] == s:
+                return i
+            i += 1
+    
+    def test_centroid_index():
+        assert(centroid_index([1, 2, 3, 4, 3, 2, 1]) == 3)
+        assert(centroid_index([1, 1, -1]) == 0)
+        assert(centroid_index([1, 2, 3]) is None)
+
+Javascript
+~~~~~~~~~~
+
+.. code:: js
+
+    /**
+     * deploys and registers tokens on contract 
+     * The object consists of:
+     * 1.) contract to register account
+     * 2.) owner of contract
+     * 3.) number of tokens to be registered 
+     */
+    const registerTokens = async function(contract, token_owner, numTokens) {
+      console.log("Registering %d tokens to %s", numTokens, token_owner)
+      const res = []
+      const owner = await contract.owner()
+      for (let i = 0; i < numTokens; i++) {
+        const token = await ERC20Mintable.new({ from: token_owner })
+        res.push(token)
+        await contract.addToken(token.address, { from: owner })
+      }
+      return res
+    }
