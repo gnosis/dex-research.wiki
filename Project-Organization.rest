@@ -1,0 +1,61 @@
+.. contents::
+
+
+1. Regular Meetings
+===================
+
+1. Sprint Planning
+2. Retrospectives
+3. Biweekly Feedback
+4. Weekly Sync
+5. Daily PPP
+
+2. dFusion Code Base & Contribution Workflow
+============================================
+
+The dƒusion project consists of several different code bases, only one of which is not public (i.e. proprietary).
+
+2.1 Public Repositories (GitHub)
+--------------------------------
+
++ dex-contracts [Solidity & Javascript]
+
+
++ dex-services [Rust]
+
+
+The services project is broken down into 3 fundamental components
+
+1. Event Listener
+2. Contract Driver
+3. Archive Node (i.e. the Database)
+
++ dex-research [Documentation]
+
+
++ dex-zksnarks (inactive)
+
+
+
+2.2 Private Repositories (GitLab)
+---------------------------------
+
++ batchAuctions (aka solver)
+
+
+
+2.3 Contribution Workflow
+-------------------------
+
+The following checklist is not 100% set-in-stone (i.e. potentially up for debate), but merely represents how the contribution process has been working until now.
+
+- All code changes submitted in the form of a Pull Request (PR)
+- Each PR should have a least two reviewers requested for features (only one if small typos) 
+- PRs require (on average) at least 1.5 approvals before merge. That is to say that two approvals are preferred, one is acceptable, but the non-approving party should at least agree with the change that is being made and not have requested changes.
+- PRs are squashed before merge (unless there is a particularly good reason not to).
+- In order to get early feedback on an incomplete contribution, please open your Pull Requests in the form of a draft.
+
+
+
+
+
