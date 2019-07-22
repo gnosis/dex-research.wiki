@@ -4,11 +4,39 @@
 1. Regular Meetings
 ===================
 
-1. Sprint Planning
-2. Retrospectives
-3. Biweekly Feedback
-4. Weekly Sync
-5. Daily PPP
+Sprint Planning & Retrospectives (devs)
+---------------------------------------
+
+These, developer oriented, meetings are intended to break down a collection of features into individual tasks and collectively evaluate/estimate their completion time. These meetings generally last about 2 hours and result in the creation of several git-hub issues (e.g. `Here <https://github.com/gnosis/dex-contracts/issues/151>`_). Furthermore, the sprint plan also results in an expected end-date.
+
+The retrospectives are planned for the end of the sprint (or whenever all the tasks are complete). Up until now we have individually made lists of things that `went well`, `didn't go well` followed by a list of `actionable items` that can be used to improve on the things that did not go well.
+
+Biweekly Feedback (one-on-one)
+------------------------------
+A somewhat new idea aimed at the `continuous integration` of team members. These meetings are only tentatively scheduled and meant for one-on-one feedback between colleagues. These can include things like what the colleague should `continue` doing, `do more` of and/or `stop` doing. 
+
+Weekly Sync (entire team)
+-------------------------
+
+Each Monday morning (~10:15 - 11) is a place for soft, but necessary, organizational items. For example
+
+- Do we need swag for devCon?, 
+- Who is going to this or that conference?
+- How was that interview last week with so and so? Should we bring them onsite? 
+
+
+Daily PPP (Progress, Plan & Problems)
+-------------------------------------
+
+There is a reminder set for each morning in the dex-execution channel where we can post and comment on each others daily Progress-Plan-Problems. For example
+
+.. code-block::
+
+    Progress: Submitted the following Pull Request for opening up token registration to white-listed users, looking forward to some feedback!
+
+    Plan: Will review Billy-Bob's refactoring of the auction order collection.
+
+    Problems: Noticed that the account Ids are being stored as a string in the archive node, but not sure if this was intended. Does anyone have additional insight on this item?
 
 2. dFusion Code Base & Contribution Workflow
 ============================================
