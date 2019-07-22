@@ -1,5 +1,5 @@
 
-- `Project Organization <organization.link>`_
+- `Project Organization <https://github.com/gnosis/dex-research/wiki/Project-Organization>`_
 - `Smart Contracts Overview <organization.link>`_
     + `Contract Code <https://github.com/gnosis/dex-contracts>`_
 - `External Services <link.com>`_
