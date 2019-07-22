@@ -46,10 +46,11 @@ The dƒusion project consists of several different code bases, only one of which
 2.1 Public Repositories (GitHub)
 --------------------------------
 
-+ dex-contracts [Solidity & Javascript]
++ `dex-contracts <https://github.com/gnosis/dex-contracts>`_ [Solidity & Javascript]
 
 
-+ dex-services [Rust]
+
++ `dex-services <https://github.com/gnosis/dex-services>`_ [Rust]
 
 
 The services project is broken down into 3 fundamental components
