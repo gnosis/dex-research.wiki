@@ -1,6 +1,6 @@
 
 - `Project Organization <https://github.com/gnosis/dex-research/wiki/Project-Organization>`_
-- `Smart Contracts Overview <organization.link>`_
+- `Smart Contracts Overview <https://github.com/gnosis/dex-research/wiki/Smart-Contract-Introduction>`_
     + `Contract Code <https://github.com/gnosis/dex-contracts>`_
 - `External Services <link.com>`_
     + `Services Code <https://github.com/gnosis/dex-services>`_
