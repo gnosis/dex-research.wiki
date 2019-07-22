@@ -4,16 +4,3 @@ Hello and welcome to your quick access guide to the dFusion project
 - `Project Organization <https://github.com/gnosis/dex-research/wiki/Project-Organization>`_
 - `Smart Contracts Overview <https://github.com/gnosis/dex-research/wiki/Smart-Contract-Introduction>`_
 
-
-Team Members
-~~~~~~~~~~~~
-
-- `Alexander Hermann <https://github.com/josojo>`_
-- `Anxo Rodriguez <https://github.com/anxolin>`_
-- `Benjamin Smith <https://github.com/bh2smith>`_
-- `Christiana Ernst <https://github.com/c3rnst>`_
-- `David Sato <https://github.com/W3stside>`_
-- `Dmitry Karpov <https://github.com/Velenir>`_
-- `Felix Leupold <https://github.com/fleupold>`_
-- `Tom Walther <https://github.com/twalth3r>`_
-
