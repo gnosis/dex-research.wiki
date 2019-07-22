@@ -1,0 +1,64 @@
+==========================================
+dFusion Smart Contract Onboarding Material
+==========================================
+.. contents::
+
+Introduction
+============
+
+
+When browsing through the contract code for the first time you'll notice that there are many contracts containing the substring "Snapp". This is a short-form for *Snark Application*. For more information on **Plasma Snapp** [Ref-PlasmaSnapp]
+
+
+Elementary/Base functionality
+-----------------------------
+
+The contract functions contained `SnappBase.sol` consist of the essential account and token registration along with deposit and withdraw features that would be expected by any _Snapplication_ (see plasma snapp). 
+
+This contract may appear somewhat hollow at first, but this is due to the fact that the original compiled `SnappBase` exceeded the block-gas limit and had to be offloaded into a second (library) contract now know as `SnappCore.sol`. We will proceed in describing the SnappBase functionality as if they were the core and base contracts were one in the same. 
+
+
+The Snapp Base admits three main feature categories 
+
+1. Registration
+2. Deposit
+3. Withdraw
+
+We examine these in greater detail below;
+
+Registration Related
+~~~~~~~~~~~~~~~~~~~~
+
+- openAccount
+- registerToken
+
+Account and token related information are amoung the very few items that the smart contract acutally stores in a fully accessible form. They are stored on the contract in the form of a bijective mapping `uint24 <--> address` where the integers are referred to through the system as as `accountId` and `tokenId` respectively. That this is bijective essentially means that no single account or token address may occupy more than one spot on this platform and, conversely, that each registered account/token will have a unique ID.
+
+It is important to note that, in Solidity, the default values for mappings with integers is zero. That is, in a niave implementation of such a mapping would treat the 0 value as implying that the account or token slot is currently empty. This woudl imply that all token and account IDs would have started from 1, which (for array indexing related reasons) was an annoying detail to be handling throughout the rest of the system. This has been addressed in the `BiMap.sol` utility contract which, in brief, allows us to have our token and account ids beginning from 0. without having to deal with this index shifting externally.
+
+
+Deposit Related
+~~~~~~~~~~~~~~~
+
+- deposit
+- applyDeposits
+
+Deposits are collected in a batch and each batch is "processed" via `applyDeposits`. That means, a user would make a deposit request (transferring the funds to the contract), but that the user's updated balance would not be reflected in the state root until that particular batch of deposits has been applied/processed.
+
+
+Withdraw Related
+~~~~~~~~~~~~~~~~
+
+- requestWithdraw
+- applyWithdraws
+- claimWithdraw
+
+Withdrawals are similar to that of deposits with the exception that no funds are transferred on request. Requests are collected in a batch (like deposits) and then processed via `applyWithdrawals`. Note that the smart contract does not know the users balance upon request, so it does not prevent a user from requesting more than they have. Only at the time of processing withdrawals are the insufficent balances (i.e. invalid requests) detected. Such invalid requests are treated as invalid (and not processed). Only after the withdraw batch has been processed, can the fund be claimed from the contract. This is subject to change, however, once the protocol has become fully decentralized. At this point, withdrawls will only be eligible for claim after the corressponding state transition has finalized.
+
+
+Auction Related Functionality
+-----------------------------
+
+- placeSellOrder(s)
+
+
