@@ -81,6 +81,8 @@ Important Structs & Events
 Auction Related Functionality
 -----------------------------
 
+Main User-Facing Functionality (place orders and process auction)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 placeSellOrder(buyT, sellT, buyA, sellA)
 
 placeStandingSellOrder(packedOrders)
@@ -88,8 +90,8 @@ placeSellOrders(packedOrders)
 
 applyAuction
 
-helpers 
-~~~~~~~
+Internal helpers 
+~~~~~~~~~~~~~~~~
 
 encode & decode order (because bytes)
 
