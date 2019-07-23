@@ -10,8 +10,8 @@ Introduction
 When browsing through the contract code for the first time you'll notice that there are many contracts containing the substring "Snapp". This is a short-form for *Snark Application*. For more information on **Plasma Snapp** [Ref-PlasmaSnapp]
 
 
-Elementary/Base functionality
------------------------------
+Base functionality [SnappBase & SnappBaseCore]
+----------------------------------------------
 
 The contract functions contained `SnappBase.sol` consist of the essential account and token registration along with deposit and withdraw features that would be expected by any `Snapplication` (see plasma snapp). 
 
@@ -56,9 +56,98 @@ Withdraw Related
 Withdrawals are similar to that of deposits with the exception that no funds are transferred on request. Requests are collected in a batch (like deposits) and then processed via `applyWithdrawals`. Note that the smart contract does not know the users balance upon request, so it does not prevent a user from requesting more than they have. Only at the time of processing withdrawals are the insufficient balances (i.e. invalid requests) detected. Such invalid requests are treated as invalid (and not processed). Only after the withdraw batch has been processed, can the fund be claimed from the contract. This is subject to change, however, once the protocol has become fully decentralized. At this point, withdraws will only be eligible for claim after the corresponding state transition has finalized.
 
 
+Important Structs & Events
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. code-block::
+
+    event WithdrawRequest(uint16 accountId, uint8 tokenId, uint128 amount, uint slot, uint16 slotIndex);
+    event Deposit(uint16 accountId, uint8 tokenId, uint128 amount, uint slot, uint16 slotIndex);
+    event StateTransition(uint8 transitionType, uint stateIndex, bytes32 stateHash, uint slot);
+    event SnappInitialization(bytes32 stateHash, uint8 maxTokens, uint16 maxAccounts);
+
+    struct PendingBatch {
+        uint16 size;                   // Number of deposits in this batch
+        bytes32 shaHash;               // Rolling shaHash of all deposits
+        uint creationTimestamp;        // Timestamp of batch creation
+        uint appliedAccountStateIndex; // accountState index when batch applied (for rollback), 0 implies not applied.
+    }
+
+    struct ClaimableWithdrawState {
+        bytes32 merkleRoot;                      // Merkle root of claimable withdraws in this block
+        bool[WITHDRAW_BATCH_SIZE] claimedBitmap; // Bitmap signalling which withdraws have been claimed
+        uint appliedAccountStateIndex;           // AccountState when this state was created (for rollback)
+    }
 Auction Related Functionality
 -----------------------------
 
-- placeSellOrder(s)
+placeSellOrder(buyT, sellT, buyA, sellA)
+
+placeStandingSellOrder(packedOrders)
+placeSellOrders(packedOrders)
+
+applyAuction
+
+helpers 
+~~~~~~~
+
+encode & decode order (because bytes)
+
+create new pending batch
+    - only here because the logic got so messy with standing orders.
+
+
+Structs & Events
+~~~~~~~~~~~~~~~~
+
+.. code-block::
+
+    event SellOrder(
+        uint auctionId,
+        uint16 slotIndex,
+        uint16 accountId,
+        uint8 buyToken,
+        uint8 sellToken,
+        uint96 buyAmount,
+        uint96 sellAmount
+    );
+
+    event StandingSellOrderBatch(
+        uint currentBatchIndex,
+        uint validFromAuctionId,
+        uint16 accountId,
+        bytes packedOrders
+    );
+
+    event AuctionSettlement(
+        uint auctionId,
+        uint stateIndex,
+        bytes32 stateHash,
+        bytes pricesAndVolumes
+    );
+
+    event AuctionInitialization(
+        uint16 maxOrders,
+        uint16 numReservedAccounts,
+        uint16 ordersPerReservedAccount
+    );
+
+
+Something New
+~~~~~~~~~~~~~
+
+.. code-block::
+
+    struct AuctionResult {
+        address solver;
+        uint objectiveValue;
+        bytes32 tentativeState;
+    }
+    mapping (uint => AuctionResult) public auctionResults;
+
+
+Something upcomming
+~~~~~~~~~~~~~~~~~~~
+PendingAuction <---> Pending Batch but with an extra field for solution hash.
 
 
