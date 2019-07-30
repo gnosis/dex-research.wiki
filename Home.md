@@ -13,7 +13,7 @@ A few items of interest:
 
 
 - [Alexander Hermann](https://github.com/josojo) - Mechanism Design
-- [Anxo Rodriguez](https://github.com/anxolin) 
+- [Anxo Rodriguez](https://github.com/anxolin) - Software Engineering 
 - [Benjamin Smith](https://github.com/bh2smith) - Mathematics & Software Engineering
 - [Christiana Ernst](https://github.com/c3rnst)
 - [David Sato](https://github.com/W3stside)
