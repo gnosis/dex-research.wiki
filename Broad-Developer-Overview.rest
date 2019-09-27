@@ -18,18 +18,16 @@ Note that the zkSnark state transition related stuff is inspired by Alex's `Eth 
 Active Repositories
 -------------------
 
-`dex research <https://github.com/gnosis/dex-research>`_ [mostly documents]
-`dex contracts <https://github.com/gnosis/dex-contracts>`_ [Solidity & Javascript]
-`dex services <https://github.com/gnosis/dex-services>`_ [Rust]
+- `dex research <https://github.com/gnosis/dex-research>`_ [mostly documents]
+- `dex contracts <https://github.com/gnosis/dex-contracts>`_ [Solidity & Javascript]
+- `dex services <https://github.com/gnosis/dex-services>`_ [Rust]
 
 Please check contracts and services repo for "good first issues".
 
-`Research Issues <https://github.com/gnosis/dex-research/issues>`_
-
 One particularly interesting/fun research issue is the implementation of a `Fast Withdraw Contract <https://github.com/gnosis/dex-research/issues/26>`_
-
-`Contract Issues <https://github.com/gnosis/dex-contracts/issues>`_
-`Services Issues <https://github.com/gnosis/dex-services/issues>`_
+- `Research Issues <https://github.com/gnosis/dex-research/issues>`_
+- `Contract Issues <https://github.com/gnosis/dex-contracts/issues>`_
+- `Services Issues <https://github.com/gnosis/dex-services/issues>`_
 
 
 On Boarding Exercises
