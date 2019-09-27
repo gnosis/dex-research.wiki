@@ -1,6 +1,6 @@
-+++++++++++++++++++++++++++
-dFusion Project On Boarding
-+++++++++++++++++++++++++++
++++++++++++++++++++++++++++++++++++++++++++++
+dFusion Project On Boarding (with Exercises!)
++++++++++++++++++++++++++++++++++++++++++++++
 
 
 Protocol Specification
