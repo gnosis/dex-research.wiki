@@ -25,6 +25,7 @@ Active Repositories
 Please check contracts and services repo for "good first issues".
 
 One particularly interesting/fun research issue is the implementation of a `Fast Withdraw Contract <https://github.com/gnosis/dex-research/issues/26>`_
+
 - `Research Issues <https://github.com/gnosis/dex-research/issues>`_
 - `Contract Issues <https://github.com/gnosis/dex-contracts/issues>`_
 - `Services Issues <https://github.com/gnosis/dex-services/issues>`_
