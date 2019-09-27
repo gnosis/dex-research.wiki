@@ -1,0 +1,58 @@
+++++++++++++++++++++++++++
+dFusion Project Onboarding
+++++++++++++++++++++++++++
+
+    
+Our Exchange Mechanism
+----------------------
+
+`Slightly outdated PDF <https://github.com/gnosis/dex-research/blob/master/BatchAuctionOptimization/batchauctions.pdf>`_
+
+Protocol Specification
+----------------------
+
+ `Recent Paper <https://github.com/gnosis/dex-research/blob/master/dFusion/dfusion.v1.pdf>`_ (accepted for publication)
+
+ `Formal Specification <https://github.com/gnosis/dex-research/blob/master/dFusion/dFusion.rst>`_ [Slightly out of date]
+        
+ Note that the zkSnark state transition related stuff is inspired by Alex's `Eth Research <https://ethresear.ch>`_ post `Plasma Snapp <https://ethresear.ch/t/plasma-snapp-fully-verified-plasma-chain/3391>`_ which was inspired by Barry WhiteHat's post `Roll Up <https://github.com/barryWhiteHat/roll_up>`_. A "competitor" of ours Starkware has a few very good articles on Medium `Starkware Medium <https://medium.com/@StarkWare>`_ (Search for "StarkDEX Deep Dive (parts 1 to 4)". Also, their article on `Validity vs Fraud Proofs <https://medium.com/starkware/validity-proofs-vs-fraud-proofs-4ef8b4d3d87a>`_ was quite good.
+
+`Vitaliks website <https://vitalik.ca/>`_  where he has recently posted about PLONKS, but perhaps its better to read his article about `ZKSNARKS <https://medium.com/@VitalikButerin/zk-snarks-under-the-hood-b33151a013f6>`_
+
+
+Active Repositories
+-------------------
+
+`dex research <https://github.com/gnosis/dex-research>`_ [mostly documents]
+`dex contracts <https://github.com/gnosis/dex-contracts>`_ [Solidity & Javascript]
+`dex services <https://github.com/gnosis/dex-services>`_ [Rust]
+
+Please check contracts and services repo for "good first issues".
+
+`Research Issues <https://github.com/gnosis/dex-research/issues>`_
+
+One particularly interesting/fun research issue is the implementation of a `Fast Withdraw Contract <https://github.com/gnosis/dex-research/issues/26>`_
+
+`Contract Issues <https://github.com/gnosis/dex-contracts/issues>`_
+`Services Issues <https://github.com/gnosis/dex-services/issues>`_
+
+
+On Boarding Exercises
+---------------------
+
+Note: Requires access to the internal company drive
+
+- `Scam Coin ICO <https://drive.google.com/open?id=1HagdvQApJeS2NtdlOkweZV8sQU8KBJ3PsQgmXSpCia0>`_
+- `zkSnarks with Zokrates <https://drive.google.com/open?id=1v6D6_GO2ZDkBbKoq_BEorQyji0I15cO5rfHIdwJrVTU>`_
+
+
+Another great list of on boarding material can be found in the drive `here <https://drive.google.com/open?id=1vLpEqbkefgPl1ZCJ2wsxryTNy2dyAjmXm23-rVCKlKY>`_
+
+
+
+
+
+
+
+
+
