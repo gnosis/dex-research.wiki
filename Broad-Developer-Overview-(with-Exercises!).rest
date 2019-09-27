@@ -11,11 +11,11 @@ Our Exchange Mechanism
 Protocol Specification
 ----------------------
 
- `Recent Paper <https://github.com/gnosis/dex-research/blob/master/dFusion/dfusion.v1.pdf>`_ (accepted for publication)
+- `Recent Paper <https://github.com/gnosis/dex-research/blob/master/dFusion/dfusion.v1.pdf>`_ [accepted for publication]
 
- `Formal Specification <https://github.com/gnosis/dex-research/blob/master/dFusion/dFusion.rst>`_ [Slightly out of date]
+- `Design Specification <https://github.com/gnosis/dex-research/blob/master/dFusion/dFusion.rst>`_ [Slightly out of date]
         
- Note that the zkSnark state transition related stuff is inspired by Alex's `Eth Research <https://ethresear.ch>`_ post `Plasma Snapp <https://ethresear.ch/t/plasma-snapp-fully-verified-plasma-chain/3391>`_ which was inspired by Barry WhiteHat's post `Roll Up <https://github.com/barryWhiteHat/roll_up>`_. A "competitor" of ours Starkware has a few very good articles on Medium `Starkware Medium <https://medium.com/@StarkWare>`_ (Search for "StarkDEX Deep Dive (parts 1 to 4)". Also, their article on `Validity vs Fraud Proofs <https://medium.com/starkware/validity-proofs-vs-fraud-proofs-4ef8b4d3d87a>`_ was quite good.
+Note that the zkSnark state transition related stuff is inspired by Alex's `Eth Research <https://ethresear.ch>`_ post `Plasma Snapp <https://ethresear.ch/t/plasma-snapp-fully-verified-plasma-chain/3391>`_ which was inspired by Barry WhiteHat's post `Roll Up <https://github.com/barryWhiteHat/roll_up>`_. A "competitor" of ours Starkware has a few very good articles on Medium `Starkware Medium <https://medium.com/@StarkWare>`_ (Search for "StarkDEX Deep Dive (parts 1 to 4)". Also, their article on `Validity vs Fraud Proofs <https://medium.com/starkware/validity-proofs-vs-fraud-proofs-4ef8b4d3d87a>`_ was quite good.
 
 `Vitaliks website <https://vitalik.ca/>`_  where he has recently posted about PLONKS, but perhaps its better to read his article about `ZKSNARKS <https://medium.com/@VitalikButerin/zk-snarks-under-the-hood-b33151a013f6>`_
 
