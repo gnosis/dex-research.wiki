@@ -5,7 +5,7 @@ dFusion Project On Boarding
 
 Protocol Specification
 ----------------------
-- `Our Exchange Mechanism <https://github.com/gnosis/dex-research/blob/master/BatchAuctionOptimization/batchauctions.pdf>`_
+- `Our Exchange Mechanism <https://github.com/gnosis/dex- research/blob/master/BatchAuctionOptimization/batchauctions.pdf>`_ [Slightly Outdated pdf]
 - `Recent Paper <https://github.com/gnosis/dex-research/blob/master/dFusion/dfusion.v1.pdf>`_ [accepted for publication]
 
 - `Design Specification <https://github.com/gnosis/dex-research/blob/master/dFusion/dFusion.rst>`_ [Slightly out of date]
