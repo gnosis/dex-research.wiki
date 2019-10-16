@@ -20,5 +20,6 @@ A few items of interest:
 - [Dmitry Karpov](https://github.com/Velenir)
 - [Felix Leupold](https://github.com/fleupold) - Software Engineering
 - [Tom Walther](https://github.com/twalth3r) - Mathematics & Combinatorial Optimization
+- [Nicholas Lordello](https://github.com/nlordell) - Software Engineering
 
 
